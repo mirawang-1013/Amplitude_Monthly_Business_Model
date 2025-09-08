@@ -1,0 +1,9 @@
+Step_label,"platform is ['iOS', 'Android']",platform is ['iOS'],platform is ['Android'],platform is ['Android'] AND userdata_cohort is ['4tdkjll7'],platform is ['iOS'] AND userdata_cohort is ['4tdkjll7'],userdata_cohort is ['4tdkjll7']
+launch_app,23657,17398,6286,3464,12004,15441
+step_conversion_rate (%),100.0%,100.0%,100.0%,100.0%,100.0%,100.0%
+view_content_listing_page,18920,13904,5043,3230,10191,13394
+step_conversion_rate (%),79.98%,79.92%,80.23%,93.24%,84.9%,86.74%
+view_content_detail_page,10404,7799,2629,1834,5838,7648
+step_conversion_rate (%),43.98%,44.83%,41.82%,52.94%,48.63%,49.53%
+ce:view_pdp_page,4995,3889,1121,845,3038,3868
+step_conversion_rate (%),21.11%,22.35%,17.83%,24.39%,25.31%,25.05%

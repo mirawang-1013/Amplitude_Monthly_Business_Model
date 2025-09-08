@@ -1,0 +1,37 @@
+funnel_name,segment,cumulativeRaw,final_conversion(%)
+AU→CLP→CDP→PDP,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS"", ""Android""]}","[26986, 21401, 11699, 5743]",21.28
+AU→CLP→CDP→PDP,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS""]}","[20182, 15940, 9039, 4578]",22.68
+AU→CLP→CDP→PDP,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""Android""]}","[6834, 5491, 2681, 1180]",17.27
+AU→CLP→CDP→PDP,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""Android""]}","[3889, 3638, 1889, 884]",22.73
+AU→CLP→CDP→PDP,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS""]}","[13441, 11487, 6665, 3493]",25.99
+AU→CLP→CDP→PDP,"{""prop"": ""userdata_cohort"", ""op"": ""is"", ""values"": [""4tdkjll7""]}","[17300, 15095, 8533, 4362]",25.21
+AU→Shopping Tab,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS"", ""Android""]}","[26986, 7270]",26.94
+AU→Shopping Tab,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS""]}","[20182, 5377]",26.64
+AU→Shopping Tab,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""Android""]}","[6834, 1907]",27.9
+AU→Shopping Tab,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""Android""]}","[3889, 1409]",36.23
+AU→Shopping Tab,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS""]}","[13441, 4145]",30.84
+AU→Shopping Tab,"{""prop"": ""userdata_cohort"", ""op"": ""is"", ""values"": [""4tdkjll7""]}","[17300, 5540]",32.02
+AU→Search,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS"", ""Android""]}","[26986, 10160]",37.65
+AU→Search,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS""]}","[20182, 8265]",40.95
+AU→Search,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""Android""]}","[6834, 1915]",28.02
+AU→Search,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""Android""]}","[3889, 1414]",36.36
+AU→Search,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS""]}","[13441, 6207]",46.18
+AU→Search,"{""prop"": ""userdata_cohort"", ""op"": ""is"", ""values"": [""4tdkjll7""]}","[17300, 7601]",43.94
+AU→Collection Users,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS"", ""Android""]}","[26986, 6640]",24.61
+AU→Collection Users,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS""]}","[20182, 4704]",23.31
+AU→Collection Users,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""Android""]}","[6834, 1952]",28.56
+AU→Collection Users,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""Android""]}","[3889, 1464]",37.64
+AU→Collection Users,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS""]}","[13441, 3744]",27.86
+AU→Collection Users,"{""prop"": ""userdata_cohort"", ""op"": ""is"", ""values"": [""4tdkjll7""]}","[17300, 5192]",30.01
+AU→Product Users,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS"", ""Android""]}","[26986, 9595]",35.56
+AU→Product Users,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS""]}","[20182, 6762]",33.51
+AU→Product Users,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""Android""]}","[6834, 2849]",41.69
+AU→Product Users,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""Android""]}","[3889, 1983]",50.99
+AU→Product Users,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS""]}","[13441, 5077]",37.77
+AU→Product Users,"{""prop"": ""userdata_cohort"", ""op"": ""is"", ""values"": [""4tdkjll7""]}","[17300, 7044]",40.72
+AU→ATC Users,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS"", ""Android""]}","[26986, 2825]",10.47
+AU→ATC Users,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS""]}","[20182, 1998]",9.9
+AU→ATC Users,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""Android""]}","[6834, 835]",12.22
+AU→ATC Users,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""Android""]}","[3889, 678]",17.43
+AU→ATC Users,"{""prop"": ""platform"", ""op"": ""is"", ""values"": [""iOS""]}","[13441, 1723]",12.82
+AU→ATC Users,"{""prop"": ""userdata_cohort"", ""op"": ""is"", ""values"": [""4tdkjll7""]}","[17300, 2393]",13.83

@@ -1,0 +1,29 @@
+funnel_name,Step_label,"platform is ['iOS', 'Android']",platform is ['iOS'],platform is ['Android'],platform is ['Android'] AND userdata_cohort is ['4tdkjll7'],platform is ['iOS'] AND userdata_cohort is ['4tdkjll7'],userdata_cohort is ['4tdkjll7']
+AU→ATC Users,launch_app,22745,16755,6011,3999,10786,14764
+AU→ATC Users,step_conversion_rate (%),100.0%,100.0%,100.0%,100.0%,100.0%,100.0%
+AU→ATC Users,add_to_cart,3029,2137,900,797,1818,2607
+AU→ATC Users,step_conversion_rate (%),13.32%,12.75%,14.97%,19.93%,16.86%,17.66%
+AU→CLP→CDP→PDP,launch_app,22745,16755,6011,3999,10786,14764
+AU→CLP→CDP→PDP,step_conversion_rate (%),100.0%,100.0%,100.0%,100.0%,100.0%,100.0%
+AU→CLP→CDP→PDP,view_content_listing_page,19478,14287,5212,3787,9995,13761
+AU→CLP→CDP→PDP,step_conversion_rate (%),85.64%,85.27%,86.71%,94.7%,92.67%,93.21%
+AU→CLP→CDP→PDP,view_content_detail_page,8849,6584,2281,1754,4824,6562
+AU→CLP→CDP→PDP,step_conversion_rate (%),38.91%,39.3%,37.95%,43.86%,44.72%,44.45%
+AU→CLP→CDP→PDP,ce:view_pdp_page,4615,3545,1077,849,2664,3506
+AU→CLP→CDP→PDP,step_conversion_rate (%),20.29%,21.16%,17.92%,21.23%,24.7%,23.75%
+AU→Collection Users,launch_app,22745,16755,6011,3999,10786,14764
+AU→Collection Users,step_conversion_rate (%),100.0%,100.0%,100.0%,100.0%,100.0%,100.0%
+AU→Collection Users,screen_view (content_group1 is ['collection']),10214,7330,2898,2249,5393,7628
+AU→Collection Users,step_conversion_rate (%),44.91%,43.75%,48.21%,56.24%,50.0%,51.67%
+AU→Product Users,launch_app,22745,16755,6011,3999,10786,14764
+AU→Product Users,step_conversion_rate (%),100.0%,100.0%,100.0%,100.0%,100.0%,100.0%
+AU→Product Users,screen_view (content_group1 is ['product']),10601,7430,3185,2437,5459,7882
+AU→Product Users,step_conversion_rate (%),46.61%,44.34%,52.99%,60.94%,50.61%,53.39%
+AU→Search,launch_app,22745,16755,6011,3999,10786,14764
+AU→Search,step_conversion_rate (%),100.0%,100.0%,100.0%,100.0%,100.0%,100.0%
+AU→Search,screen_view (content_group1 is ['search']),8082,6080,2014,1667,4599,6254
+AU→Search,step_conversion_rate (%),35.53%,36.29%,33.51%,41.69%,42.64%,42.36%
+AU→Shopping Tab,launch_app,22745,16755,6011,3999,10786,14764
+AU→Shopping Tab,step_conversion_rate (%),100.0%,100.0%,100.0%,100.0%,100.0%,100.0%
+AU→Shopping Tab,click_shop_tab,7708,5596,2124,1620,4284,5892
+AU→Shopping Tab,step_conversion_rate (%),33.89%,33.4%,35.34%,40.51%,39.72%,39.91%

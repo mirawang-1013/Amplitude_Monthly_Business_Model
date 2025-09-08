@@ -1,0 +1,85 @@
+start_date,end_date,funnel_name,segment_index,segment_label,step_index,step_label,users_at_step,step_conversion_rate,final_conversion_rate
+20250401,20250430,AU→CLP→CDP→PDP,0,"platform is ['iOS', 'Android']",1,launch_app,20865,1.0,21.418643661634317
+20250401,20250430,AU→CLP→CDP→PDP,0,"platform is ['iOS', 'Android']",2,view_content_listing_page,18060,0.8655643421998562,21.418643661634317
+20250401,20250430,AU→CLP→CDP→PDP,0,"platform is ['iOS', 'Android']",3,view_content_detail_page,8529,0.4087706685837527,21.418643661634317
+20250401,20250430,AU→CLP→CDP→PDP,0,"platform is ['iOS', 'Android']",4,ce:view_pdp_page,4469,0.21418643661634315,21.418643661634317
+20250401,20250430,AU→CLP→CDP→PDP,1,platform is ['iOS'],1,launch_app,15353,1.0,22.529798736403308
+20250401,20250430,AU→CLP→CDP→PDP,1,platform is ['iOS'],2,view_content_listing_page,13432,0.8748778740311339,22.529798736403308
+20250401,20250430,AU→CLP→CDP→PDP,1,platform is ['iOS'],3,view_content_detail_page,6287,0.40949651533902165,22.529798736403308
+20250401,20250430,AU→CLP→CDP→PDP,1,platform is ['iOS'],4,ce:view_pdp_page,3459,0.2252979873640331,22.529798736403308
+20250401,20250430,AU→CLP→CDP→PDP,2,platform is ['Android'],1,launch_app,5535,1.0,18.446251129177956
+20250401,20250430,AU→CLP→CDP→PDP,2,platform is ['Android'],2,view_content_listing_page,4650,0.8401084010840109,18.446251129177956
+20250401,20250430,AU→CLP→CDP→PDP,2,platform is ['Android'],3,view_content_detail_page,2255,0.4074074074074074,18.446251129177956
+20250401,20250430,AU→CLP→CDP→PDP,2,platform is ['Android'],4,ce:view_pdp_page,1021,0.18446251129177957,18.446251129177956
+20250401,20250430,AU→CLP→CDP→PDP,3,platform is ['Android'] AND userdata_cohort is ['4tdkjll7'],1,launch_app,3673,1.0,21.045466920773208
+20250401,20250430,AU→CLP→CDP→PDP,3,platform is ['Android'] AND userdata_cohort is ['4tdkjll7'],2,view_content_listing_page,3305,0.8998094200925674,21.045466920773208
+20250401,20250430,AU→CLP→CDP→PDP,3,platform is ['Android'] AND userdata_cohort is ['4tdkjll7'],3,view_content_detail_page,1622,0.44160087122243397,21.045466920773208
+20250401,20250430,AU→CLP→CDP→PDP,3,platform is ['Android'] AND userdata_cohort is ['4tdkjll7'],4,ce:view_pdp_page,773,0.2104546692077321,21.045466920773208
+20250401,20250430,AU→CLP→CDP→PDP,4,platform is ['iOS'] AND userdata_cohort is ['4tdkjll7'],1,launch_app,10727,1.0,25.59895590565862
+20250401,20250430,AU→CLP→CDP→PDP,4,platform is ['iOS'] AND userdata_cohort is ['4tdkjll7'],2,view_content_listing_page,9895,0.9224387060687984,25.59895590565862
+20250401,20250430,AU→CLP→CDP→PDP,4,platform is ['iOS'] AND userdata_cohort is ['4tdkjll7'],3,view_content_detail_page,4813,0.4486808986669153,25.59895590565862
+20250401,20250430,AU→CLP→CDP→PDP,4,platform is ['iOS'] AND userdata_cohort is ['4tdkjll7'],4,ce:view_pdp_page,2746,0.2559895590565862,25.59895590565862
+20250401,20250430,AU→CLP→CDP→PDP,5,userdata_cohort is ['4tdkjll7'],1,launch_app,14377,1.0,24.40008346664812
+20250401,20250430,AU→CLP→CDP→PDP,5,userdata_cohort is ['4tdkjll7'],2,view_content_listing_page,13178,0.9166029074215761,24.40008346664812
+20250401,20250430,AU→CLP→CDP→PDP,5,userdata_cohort is ['4tdkjll7'],3,view_content_detail_page,6422,0.4466856785142937,24.40008346664812
+20250401,20250430,AU→CLP→CDP→PDP,5,userdata_cohort is ['4tdkjll7'],4,ce:view_pdp_page,3508,0.2440008346664812,24.40008346664812
+20250401,20250430,AU→Shopping Tab,0,"platform is ['iOS', 'Android']",1,launch_app,20865,1.0,31.617541337167506
+20250401,20250430,AU→Shopping Tab,0,"platform is ['iOS', 'Android']",2,click_shop_tab,6597,0.31617541337167504,31.617541337167506
+20250401,20250430,AU→Shopping Tab,1,platform is ['iOS'],1,launch_app,15353,1.0,31.642024360059924
+20250401,20250430,AU→Shopping Tab,1,platform is ['iOS'],2,click_shop_tab,4858,0.3164202436005992,31.642024360059924
+20250401,20250430,AU→Shopping Tab,2,platform is ['Android'],1,launch_app,5535,1.0,31.65311653116531
+20250401,20250430,AU→Shopping Tab,2,platform is ['Android'],2,click_shop_tab,1752,0.3165311653116531,31.65311653116531
+20250401,20250430,AU→Shopping Tab,3,platform is ['Android'] AND userdata_cohort is ['4tdkjll7'],1,launch_app,3673,1.0,37.108630547236594
+20250401,20250430,AU→Shopping Tab,3,platform is ['Android'] AND userdata_cohort is ['4tdkjll7'],2,click_shop_tab,1363,0.37108630547236593,37.108630547236594
+20250401,20250430,AU→Shopping Tab,4,platform is ['iOS'] AND userdata_cohort is ['4tdkjll7'],1,launch_app,10727,1.0,36.89754824275193
+20250401,20250430,AU→Shopping Tab,4,platform is ['iOS'] AND userdata_cohort is ['4tdkjll7'],2,click_shop_tab,3958,0.3689754824275193,36.89754824275193
+20250401,20250430,AU→Shopping Tab,5,userdata_cohort is ['4tdkjll7'],1,launch_app,14377,1.0,36.920080684426516
+20250401,20250430,AU→Shopping Tab,5,userdata_cohort is ['4tdkjll7'],2,click_shop_tab,5308,0.36920080684426515,36.920080684426516
+20250401,20250430,AU→Search,0,"platform is ['iOS', 'Android']",1,launch_app,20865,1.0,39.44883776659477
+20250401,20250430,AU→Search,0,"platform is ['iOS', 'Android']",2,screen_view (content_group1 is ['search']),8231,0.39448837766594774,39.44883776659477
+20250401,20250430,AU→Search,1,platform is ['iOS'],1,launch_app,15353,1.0,41.64007034455807
+20250401,20250430,AU→Search,1,platform is ['iOS'],2,screen_view (content_group1 is ['search']),6393,0.41640070344558067,41.64007034455807
+20250401,20250430,AU→Search,2,platform is ['Android'],1,launch_app,5535,1.0,33.459801264679314
+20250401,20250430,AU→Search,2,platform is ['Android'],2,screen_view (content_group1 is ['search']),1852,0.3345980126467931,33.459801264679314
+20250401,20250430,AU→Search,3,platform is ['Android'] AND userdata_cohort is ['4tdkjll7'],1,launch_app,3673,1.0,38.551592703512114
+20250401,20250430,AU→Search,3,platform is ['Android'] AND userdata_cohort is ['4tdkjll7'],2,screen_view (content_group1 is ['search']),1416,0.38551592703512116,38.551592703512114
+20250401,20250430,AU→Search,4,platform is ['iOS'] AND userdata_cohort is ['4tdkjll7'],1,launch_app,10727,1.0,46.79779994406638
+20250401,20250430,AU→Search,4,platform is ['iOS'] AND userdata_cohort is ['4tdkjll7'],2,screen_view (content_group1 is ['search']),5020,0.46797799944066376,46.79779994406638
+20250401,20250430,AU→Search,5,userdata_cohort is ['4tdkjll7'],1,launch_app,14377,1.0,44.668567851429366
+20250401,20250430,AU→Search,5,userdata_cohort is ['4tdkjll7'],2,screen_view (content_group1 is ['search']),6422,0.44668567851429364,44.668567851429366
+20250401,20250430,AU→Collection Users,0,"platform is ['iOS', 'Android']",1,launch_app,20865,1.0,39.76036424634555
+20250401,20250430,AU→Collection Users,0,"platform is ['iOS', 'Android']",2,screen_view (content_group1 is ['collection']),8296,0.39760364246345553,39.76036424634555
+20250401,20250430,AU→Collection Users,1,platform is ['iOS'],1,launch_app,15353,1.0,39.236631277274796
+20250401,20250430,AU→Collection Users,1,platform is ['iOS'],2,screen_view (content_group1 is ['collection']),6024,0.39236631277274797,39.236631277274796
+20250401,20250430,AU→Collection Users,2,platform is ['Android'],1,launch_app,5535,1.0,41.22854561878952
+20250401,20250430,AU→Collection Users,2,platform is ['Android'],2,screen_view (content_group1 is ['collection']),2282,0.4122854561878952,41.22854561878952
+20250401,20250430,AU→Collection Users,3,platform is ['Android'] AND userdata_cohort is ['4tdkjll7'],1,launch_app,3673,1.0,47.15491423904166
+20250401,20250430,AU→Collection Users,3,platform is ['Android'] AND userdata_cohort is ['4tdkjll7'],2,screen_view (content_group1 is ['collection']),1732,0.47154914239041656,47.15491423904166
+20250401,20250430,AU→Collection Users,4,platform is ['iOS'] AND userdata_cohort is ['4tdkjll7'],1,launch_app,10727,1.0,43.926540505267084
+20250401,20250430,AU→Collection Users,4,platform is ['iOS'] AND userdata_cohort is ['4tdkjll7'],2,screen_view (content_group1 is ['collection']),4712,0.4392654050526708,43.926540505267084
+20250401,20250430,AU→Collection Users,5,userdata_cohort is ['4tdkjll7'],1,launch_app,14377,1.0,44.75203449954789
+20250401,20250430,AU→Collection Users,5,userdata_cohort is ['4tdkjll7'],2,screen_view (content_group1 is ['collection']),6434,0.4475203449954789,44.75203449954789
+20250401,20250430,AU→Product Users,0,"platform is ['iOS', 'Android']",1,launch_app,20865,1.0,46.24011502516176
+20250401,20250430,AU→Product Users,0,"platform is ['iOS', 'Android']",2,screen_view (content_group1 is ['product']),9648,0.46240115025161754,46.24011502516176
+20250401,20250430,AU→Product Users,1,platform is ['iOS'],1,launch_app,15353,1.0,45.39829349312838
+20250401,20250430,AU→Product Users,1,platform is ['iOS'],2,screen_view (content_group1 is ['product']),6970,0.4539829349312838,45.39829349312838
+20250401,20250430,AU→Product Users,2,platform is ['Android'],1,launch_app,5535,1.0,48.63595302619693
+20250401,20250430,AU→Product Users,2,platform is ['Android'],2,screen_view (content_group1 is ['product']),2692,0.48635953026196926,48.63595302619693
+20250401,20250430,AU→Product Users,3,platform is ['Android'] AND userdata_cohort is ['4tdkjll7'],1,launch_app,3673,1.0,54.34249931935747
+20250401,20250430,AU→Product Users,3,platform is ['Android'] AND userdata_cohort is ['4tdkjll7'],2,screen_view (content_group1 is ['product']),1996,0.5434249931935747,54.34249931935747
+20250401,20250430,AU→Product Users,4,platform is ['iOS'] AND userdata_cohort is ['4tdkjll7'],1,launch_app,10727,1.0,50.15381746993568
+20250401,20250430,AU→Product Users,4,platform is ['iOS'] AND userdata_cohort is ['4tdkjll7'],2,screen_view (content_group1 is ['product']),5380,0.5015381746993568,50.15381746993568
+20250401,20250430,AU→Product Users,5,userdata_cohort is ['4tdkjll7'],1,launch_app,14377,1.0,51.20678862071364
+20250401,20250430,AU→Product Users,5,userdata_cohort is ['4tdkjll7'],2,screen_view (content_group1 is ['product']),7362,0.5120678862071364,51.20678862071364
+20250401,20250430,AU→ATC Users,0,"platform is ['iOS', 'Android']",1,launch_app,20865,1.0,14.258327342439491
+20250401,20250430,AU→ATC Users,0,"platform is ['iOS', 'Android']",2,add_to_cart,2975,0.14258327342439492,14.258327342439491
+20250401,20250430,AU→ATC Users,1,platform is ['iOS'],1,launch_app,15353,1.0,13.893050218198397
+20250401,20250430,AU→ATC Users,1,platform is ['iOS'],2,add_to_cart,2133,0.13893050218198397,13.893050218198397
+20250401,20250430,AU→ATC Users,2,platform is ['Android'],1,launch_app,5535,1.0,15.338753387533878
+20250401,20250430,AU→ATC Users,2,platform is ['Android'],2,add_to_cart,849,0.15338753387533877,15.338753387533878
+20250401,20250430,AU→ATC Users,3,platform is ['Android'] AND userdata_cohort is ['4tdkjll7'],1,launch_app,3673,1.0,19.057990743261637
+20250401,20250430,AU→ATC Users,3,platform is ['Android'] AND userdata_cohort is ['4tdkjll7'],2,add_to_cart,700,0.19057990743261638,19.057990743261637
+20250401,20250430,AU→ATC Users,4,platform is ['iOS'] AND userdata_cohort is ['4tdkjll7'],1,launch_app,10727,1.0,17.097044840123054
+20250401,20250430,AU→ATC Users,4,platform is ['iOS'] AND userdata_cohort is ['4tdkjll7'],2,add_to_cart,1834,0.17097044840123055,17.097044840123054
+20250401,20250430,AU→ATC Users,5,userdata_cohort is ['4tdkjll7'],1,launch_app,14377,1.0,17.57668498295889
+20250401,20250430,AU→ATC Users,5,userdata_cohort is ['4tdkjll7'],2,add_to_cart,2527,0.17576684982958893,17.57668498295889

@@ -1,0 +1,5 @@
+Step_label,"platform is ['iOS', 'Android']",platform is ['iOS'],platform is ['Android'],platform is ['Android'] AND userdata_cohort is ['4tdkjll7'],platform is ['iOS'] AND userdata_cohort is ['4tdkjll7'],userdata_cohort is ['4tdkjll7']
+launch_app,23657,17398,6286,3464,12004,15441
+step_conversion_rate (%),100.0%,100.0%,100.0%,100.0%,100.0%,100.0%
+screen_view (content_group1 is ['product']),9033,6388,2663,1795,4851,6628
+step_conversion_rate (%),38.18%,36.72%,42.36%,51.82%,40.41%,42.92%
